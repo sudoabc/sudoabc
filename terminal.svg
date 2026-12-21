@@ -50,7 +50,7 @@
     <text y="0" class="line l1">
       <tspan class="prompt">sudoabc@github</tspan><tspan>:~$ </tspan><tspan class="cmd">whoami</tspan>
     </text>
-    <text y="24" class="line l2">sudoabc — CS student & dev</text>
+    <text y="24" class="line l2">sudoabc — CS student &amp; dev</text>
 
     
     <text y="60" class="line l3">
