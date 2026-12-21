@@ -82,7 +82,7 @@
       <tspan class="accent">dash.upset.bot</tspan><tspan x="175" class="comment"># Web dashboard for upset.bot</tspan>
     </text>
 
-    <text y="324" class="line l15">
+    <text y="334" class="line l15">
       <tspan class="prompt">sudoabc@github</tspan><tspan>:~$ </tspan><tspan class="cursor">▋</tspan>
     </text>
   </g>
