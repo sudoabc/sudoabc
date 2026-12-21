@@ -1,74 +1,101 @@
-<svg width="680" height="320" viewBox="0 0 680 320" xmlns="http://www.w3.org/2000/svg">
+<svg width="760" height="470" viewBox="0 0 760 470" xmlns="http://www.w3.org/2000/svg">
   <style>
     .bg { fill: #0d1117; stroke: #30363d; stroke-width: 1; }
     .header { fill: #161b22; }
-    .text { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 14px; fill: #c9d1d9; }
+    .text { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13.5px; fill: #c9d1d9; }
     .prompt { fill: #3fb950; font-weight: bold; }
     .cmd { fill: #79c0ff; }
     .comment { fill: #8b949e; }
     .accent { fill: #d2a8ff; }
 
-    .line { opacity: 0; animation: fadeIn 0.4s ease forwards; }
-    .l1 { animation-delay: 0.2s; }
-    .l2 { animation-delay: 0.9s; }
-    .l3 { animation-delay: 1.5s; }
-    .l4 { animation-delay: 2.2s; }
-    .l5 { animation-delay: 2.8s; }
-    .l6 { animation-delay: 3.4s; }
-    .l7 { animation-delay: 4.1s; }
-    .l8 { animation-delay: 4.8s; }
+    .line { opacity: 0; animation: fadeIn 0.35s ease forwards; }
+    .l1  { animation-delay: 0.2s; }
+    .l2  { animation-delay: 0.6s; }
+    .l3  { animation-delay: 1.0s; }
+    .l4  { animation-delay: 1.4s; }
+    .l5  { animation-delay: 1.7s; }
+    .l6  { animation-delay: 2.1s; }
+    .l7  { animation-delay: 2.5s; }
+    .l8  { animation-delay: 2.8s; }
+    .l9  { animation-delay: 3.1s; }
+    .l10 { animation-delay: 3.5s; }
+    .l11 { animation-delay: 3.9s; }
+    .l12 { animation-delay: 4.2s; }
+    .l13 { animation-delay: 4.5s; }
+    .l14 { animation-delay: 4.8s; }
+    .l15 { animation-delay: 5.2s; }
 
     .cursor {
       fill: #3fb950;
       animation: blink 1s step-end infinite;
     }
 
-    @keyframes fadeIn {
-      to { opacity: 1; }
-    }
-    @keyframes blink {
-      0%, 100% { opacity: 1; }
-      50% { opacity: 0; }
-    }
+    @keyframes fadeIn { to { opacity: 1; } }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
   </style>
 
   
-  <rect class="bg" width="680" height="320" rx="10" />
-  <path class="header" d="M 10 0 H 670 A 10 10 0 0 1 680 10 V 36 H 0 V 10 A 10 10 0 0 1 10 0 Z" />
+  <rect class="bg" width="760" height="470" rx="10" />
+  <path class="header" d="M 10 0 H 750 A 10 10 0 0 1 760 10 V 36 H 0 V 10 A 10 10 0 0 1 10 0 Z" />
 
   
   <circle cx="22" cy="18" r="6" fill="#ff5f56" />
   <circle cx="42" cy="18" r="6" fill="#ffbd2e" />
   <circle cx="62" cy="18" r="6" fill="#27c93f" />
-  <text x="340" y="23" text-anchor="middle" class="text comment" font-size="12">sudoabc — zsh — 80×24</text>
+  <text x="380" y="23" text-anchor="middle" class="text comment" font-size="12">sudoabc — zsh — 92×28</text>
 
   
   <g transform="translate(24, 68)" class="text">
+    
     <text y="0" class="line l1">
       <tspan class="prompt">sudoabc@github</tspan><tspan>:~$ </tspan><tspan class="cmd">whoami</tspan>
     </text>
-    <text y="26" class="line l2">sudoabc</text>
+    <text y="24" class="line l2">sudoabc — CS student & dev</text>
 
-    <text y="64" class="line l3">
+    
+    <text y="60" class="line l3">
       <tspan class="prompt">sudoabc@github</tspan><tspan>:~$ </tspan><tspan class="cmd">cat stack.txt</tspan>
     </text>
-    <text y="90" class="line l4">
+    <text y="84" class="line l4">
       <tspan class="accent">Languages:</tspan>  Python · TypeScript · Rust
     </text>
-    <text y="114" class="line l5">
+    <text y="108" class="line l5">
       <tspan class="accent">Platforms:</tspan>  Linux · Windows
     </text>
 
-    <text y="152" class="line l6">
+    
+    <text y="144" class="line l6">
       <tspan class="prompt">sudoabc@github</tspan><tspan>:~$ </tspan><tspan class="cmd">ls projects/</tspan>
     </text>
-    <text y="178" class="line l7">
-      <tspan class="cmd">apple_music_rpc/</tspan>  <tspan class="comment"># Discord Rich Presence for Apple Music (Rust)</tspan>
-      <tspan class="cmd">discord-mcp-agent</tspan> <tspan class="comment"># An MCP Server for Discord bots made in TypeScript</tspan>
-      <tspan class="cmd">discord_paginator</tspan> <tspan class="comment"># A high-performance, asynchronous UI pagination library for discord.py</tspan>
+    <text y="168" class="line l7">
+      <tspan class="cmd">apple_music_rpc</tspan><tspan x="175" class="comment"># Discord Rich Presence for Apple Music (Rust)</tspan>
+    </text>
+    <text y="192" class="line l8">
+      <tspan class="cmd">discord-mcp-agent</tspan><tspan x="175" class="comment"># MCP Server for Discord bots (TypeScript)</tspan>
+    </text>
+    <text y="216" class="line l9">
+      <tspan class="cmd">discord_paginator</tspan><tspan x="175" class="comment"># Async UI pagination lib for discord.py</tspan>
     </text>
 
-    <text y="216" class="line l8">
+    
+    <text y="252" class="line l10">
+      <tspan class="prompt">sudoabc@github</tspan><tspan>:~$ </tspan><tspan class="cmd">cat working_on.txt</tspan>
+    </text>
+    <text y="276" class="line l11">
+      <tspan class="accent">timber.cool</tspan><tspan x="175" class="comment"># Discord payment bot powered by Stripe</tspan>
+    </text>
+    <text y="300" class="line l12">
+      <tspan class="accent">upset.bot</tspan><tspan x="175" class="comment"># Discord bot website (200 servers · 100K users)</tspan>
+    </text>
+    <text y="324" class="line l13">
+      <tspan class="accent">dash.upset.bot</tspan><tspan x="175" class="comment"># Web dashboard for upset.bot</tspan>
+    </text>
+    <text y="348" class="line l14">
+      <tspan class="accent">fume.sh</tspan><tspan x="175" class="comment"># Discord bot (5,000 servers · 1M users)</tspan>
+    </text>
+
+    
+    <text y="384" class="line l15">
       <tspan class="prompt">sudoabc@github</tspan><tspan>:~$ </tspan><tspan class="cursor">▋</tspan>
     </text>
   </g>
