@@ -8,7 +8,6 @@
     .comment { fill: #8b949e; }
     .accent { fill: #d2a8ff; }
 
-    /* Animații de apariție rând cu rând */
     .line { opacity: 0; animation: fadeIn 0.4s ease forwards; }
     .l1 { animation-delay: 0.2s; }
     .l2 { animation-delay: 0.9s; }
@@ -48,7 +47,7 @@
     <text y="0" class="line l1">
       <tspan class="prompt">sudoabc@github</tspan><tspan>:~$ </tspan><tspan class="cmd">whoami</tspan>
     </text>
-    <text y="26" class="line l2">sudoabc — developer &amp; apps</text>
+    <text y="26" class="line l2">sudoabc</text>
 
     <text y="64" class="line l3">
       <tspan class="prompt">sudoabc@github</tspan><tspan>:~$ </tspan><tspan class="cmd">cat stack.txt</tspan>
@@ -65,6 +64,8 @@
     </text>
     <text y="178" class="line l7">
       <tspan class="cmd">apple_music_rpc/</tspan>  <tspan class="comment"># Discord Rich Presence for Apple Music (Rust)</tspan>
+      <tspan class="cmd">discord-mcp-agent</tspan> <tspan class="comment"># An MCP Server for Discord bots made in TypeScript</tspan>
+      <tspan class="cmd">discord_paginator</tspan> <tspan class="comment"># A high-performance, asynchronous UI pagination library for discord.py</tspan>
     </text>
 
     <text y="216" class="line l8">
